@@ -35,5 +35,7 @@
   "tooltip.koreanculture.korean_folding_fan_closed": "접음",
   "item.koreanculture.korean_folding_fan": "부채",
   "item.koreanculture.korean_paper": "한지",
-  "block.koreanculture.korean_paper_door": "창호지 문"
+  "block.koreanculture.korean_paper_door": "창호지 문",
+  "block.koreanculture.giwa_block": "기와 블록",
+  "item.koreanculture.giwa": "기와"
 }

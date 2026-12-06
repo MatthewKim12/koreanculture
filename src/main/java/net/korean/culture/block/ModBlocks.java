@@ -42,6 +42,12 @@ public class ModBlocks {
             new NapaCabbageCropAdvancedBlock(Block.Settings.copy(RED_PEPPER_CROP)));
     public static final Block KOREAN_PAPER_DOOR = registerBlock("korean_paper_door",
             new DoorBlock(ModBlockSetTypes.KOREAN_PAPER, Block.Settings.copy(Blocks.OAK_DOOR)));
+    public static final Block GIWA_BLOCK = registerBlock("giwa_block",
+            new Block(Block.Settings.create()
+                    .hardness(1.5f)
+                    .sounds(BlockSoundGroup.DEEPSLATE_TILES)
+                    .pistonBehavior(PistonBehavior.PUSH_ONLY)
+                    .solid()));
 
     private static Block registerBlock(String name, Block block) {
         registerBlockItem(name, block);
@@ -59,6 +65,10 @@ public class ModBlocks {
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.BUILDING_BLOCKS).register(entries -> {
             entries.add(YUT_STICK);
             entries.add(KOREAN_PAPER_DOOR);
+            entries.add(GIWA_BLOCK);
+        });
+        ItemGroupEvents.modifyEntriesEvent(ItemGroups.REDSTONE).register(entries -> {
+            entries.add(YUT_STICK);
         });
     }
 }

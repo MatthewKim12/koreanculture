@@ -86,6 +86,8 @@ public class ModItems {
             new KoreanFoldingFanAdvancedItem(new Item.Settings().component(ModDataComponents.OPEN, false)));
     public static final Item KOREAN_PAPER = registerItem("korean_paper",
             new Item(new Item.Settings()));
+    public static final Item GIWA = registerItem("giwa",
+            new Item(new Item.Settings()));
 
     private static Item registerItem(String name, Item item) {
         return Registry.register(Registries.ITEM, KoreanCulture.id(name), item);
@@ -131,6 +133,9 @@ public class ModItems {
         });
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.INGREDIENTS).register(entries -> {
             entries.add(KOREAN_PAPER);
+        });
+        ItemGroupEvents.modifyEntriesEvent(ItemGroups.BUILDING_BLOCKS).register(entries -> {
+            entries.add(GIWA);
         });
     }
 }
