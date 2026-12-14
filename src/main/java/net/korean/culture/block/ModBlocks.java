@@ -48,6 +48,10 @@ public class ModBlocks {
                     .sounds(BlockSoundGroup.DEEPSLATE_TILES)
                     .pistonBehavior(PistonBehavior.PUSH_ONLY)
                     .solid()));
+    public static final Block GIWA_ROOF = registerBlock("giwa_roof",
+            new Block(Block.Settings.copy(GIWA_BLOCK)
+                    .notSolid()
+                    .pistonBehavior(PistonBehavior.DESTROY)));
 
     private static Block registerBlock(String name, Block block) {
         registerBlockItem(name, block);
@@ -66,6 +70,7 @@ public class ModBlocks {
             entries.add(YUT_STICK);
             entries.add(KOREAN_PAPER_DOOR);
             entries.add(GIWA_BLOCK);
+            entries.add(GIWA_ROOF);
         });
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.REDSTONE).register(entries -> {
             entries.add(YUT_STICK);
