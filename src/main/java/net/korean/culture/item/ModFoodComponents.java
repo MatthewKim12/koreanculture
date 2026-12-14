@@ -105,4 +105,11 @@ public class ModFoodComponents {
                             0.2f
                     )
                     .build();
+    public static final FoodComponent JAPCHAE =
+            new FoodComponent.Builder()
+                    .nutrition(7)
+                    .saturationModifier(1.1f)
+                    .snack()
+                    .usingConvertsTo(Items.BOWL)
+                    .build();
 }

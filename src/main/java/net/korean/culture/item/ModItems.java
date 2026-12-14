@@ -88,6 +88,8 @@ public class ModItems {
             new Item(new Item.Settings()));
     public static final Item GIWA = registerItem("giwa",
             new Item(new Item.Settings()));
+    public static final Item JAPCHAE = registerItem("japchae",
+            new Item(new Item.Settings().food(ModFoodComponents.JAPCHAE)));
 
     private static Item registerItem(String name, Item item) {
         return Registry.register(Registries.ITEM, KoreanCulture.id(name), item);
@@ -113,6 +115,7 @@ public class ModItems {
             entries.add(TRIPLE_LAYER_MEAT);
             entries.add(UNFLAVORED_HEATED_RICE_CAKE);
             entries.add(SPICY_HEATED_RICE_CAKE);
+            entries.add(JAPCHAE);
         });
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.NATURAL).register(entries -> {
             entries.add(RED_PEPPER_SEEDS);
